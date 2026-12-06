@@ -5,7 +5,7 @@
 Information Visualization project, NYU Shanghai.
 Team:Maissa Bakrari, Shahd Kamal, and Hind Aljaberi
 
-**Live site:** TODO paste the GitHub Pages URL
+**Live site:** https://shahdk123.github.io/Information_Viz/
 
 ## Research question
 Which companies show up most often in publicly reported AI agent security incidents, which failure types connect them, and how has this changed over time?
