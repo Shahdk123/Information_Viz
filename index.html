@@ -81,7 +81,7 @@ a{color:var(--mint)}footer{margin-top:14px;color:var(--mute);font-size:12.5px}sv
   <div class="legend"><span><i class="sw sw-ctx"></i>All companies</span><span><i class="sw sw-sel"></i>Selected company</span></div></section></div>
  <section class="card" style="margin-top:14px"><p class="eyebrow">Severity</p><h2>How severe are the incidents in each failure type?</h2>
   <p class="sub">Each bar is one failure type, split by the severity recorded for each incident. Picking a severity above dims — rather than hides — the other segments, so the full composition stays visible. Selecting a company narrows the view to that company. Incidents with no severity recorded sit in n/a.</p>
-  <svg id="sev" width="100%" role="img" aria-label="Stacked bar chart of incidents per failure type, segmented by severity"></svg>
+  <svg id="sev-chart" width="100%" role="img" aria-label="Stacked bar chart of incidents per failure type, segmented by severity"></svg>
   <div class="legend" id="slg"></div></section>
  <section class="card" style="margin-top:14px"><p class="eyebrow">Matrix</p><h2>Companies × failure types at a glance</h2>
   <p class="sub">Each cell is the number of recorded incidents where that company and failure type co-occur. Darker means more. Rows and columns are sorted by total count, so density flows from the top-left toward the bottom-right. Click a company name to select it, a type label to filter, or a cell to jump to that company.</p>
@@ -242,7 +242,7 @@ function severity(){
    const r=perType.get(t);r[sev]++;r.total++})});
  const data=[...perType].map(([t,c])=>({t,...c})).sort((a,b)=>b.total-a.total||TN[a.t].localeCompare(TN[b.t]));
  const rh=32,m={l:235,r:60,t:4},w=760,h=Math.max(60,data.length*rh+m.t+20);
- const svg=d3.select("#sev").attr("viewBox",`0 0 ${w} ${h}`);svg.selectAll("*").remove();
+ const svg=d3.select("#sev-chart").attr("viewBox",`0 0 ${w} ${h}`);svg.selectAll("*").remove();
  const lg=d3.select("#slg");lg.selectAll("*").remove();
  SEV.forEach(s=>{const sp=lg.append("span");
   sp.append("i").attr("class","sw").style("background",SC[s]);
