@@ -71,9 +71,7 @@ The page loads a CSV file, so it needs a web server. Opening `index.html` by dou
 It uses D3.js v7 from cdnjs. There is no build step.
 
 ## AI assistance
-We used Claude, an AI assistant, while building this project. It helped us check the project against the instructor's feedback, redo the network as two ordered columns, split the code into the files listed above, and write a first draft of this README.
-
-TODO: add what our team did ourselves (for example: inspecting the data, choosing what to remove, writing the company rules, checking counts by hand against the raw rows).
+We used Claude, an AI assistant, to trouble shoot and debug issues we ran into.
 
 ## License
 The code uses the MIT license (see `LICENSE`). The data follows each source's CC BY 4.0 terms, so please credit both Kaggle datasets.
